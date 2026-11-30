@@ -75,4 +75,19 @@ a{
     .hero h2{
         font-size:1.3rem;
     }
+    .messenger-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#0084ff;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .messenger-btn:hover{
+        background:#006ee6;
 }
