@@ -53,7 +53,7 @@ a{
 /* Mobile optimization */
 @media (max-width:768px){
     .logo img{
-        width:120px;
+        width:200px;
     }
 
     header{
